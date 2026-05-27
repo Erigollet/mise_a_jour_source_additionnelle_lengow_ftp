@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.venv/
+venv/
+env/
+ 
+# PyInstaller
+*.spec
+build/
+dist/
+ 
+# Environnement
+.env
+*.env
+ 
+# Logs
+*.log
+source_add_logs/
+ 
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+ 
+# VS Code
+.vscode/
